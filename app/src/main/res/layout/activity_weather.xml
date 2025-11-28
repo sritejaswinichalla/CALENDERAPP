@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".weather">
+
+
+    <ImageView
+        android:id="@+id/cloud"
+        android:layout_width="120dp"
+        android:layout_height="400dp"
+        android:layout_marginLeft="150dp"
+        android:src="@drawable/cloud"
+
+
+        />
+
+    <ImageView
+        android:id="@+id/sunny"
+        android:layout_width="120dp"
+        android:layout_height="400dp"
+        android:layout_marginLeft="171dp"
+        android:src="@drawable/sunny"
+        android:layout_marginTop="34dp"
+
+        />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/cloud"
+        android:layout_marginTop="-109dp"
+        android:text="Weather Report"
+        android:layout_marginLeft="100dp"
+        android:textSize="30dp" />
+
+    <Button
+        android:id="@+id/wbtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/title"
+        android:layout_marginLeft="100dp"
+
+        android:layout_marginTop="91dp"
+        android:onClick="showea"
+        android:text="Show Weather Report" />
+
+</RelativeLayout>
